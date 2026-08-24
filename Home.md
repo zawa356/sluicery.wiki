@@ -1,1 +1,1 @@
-Welcome to the sluicery wiki!
+初期化
